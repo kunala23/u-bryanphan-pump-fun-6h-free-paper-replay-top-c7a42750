@@ -11,7 +11,7 @@ Pump.fun bonding-curve events — no real funds, no wallet, no network.
 ## Strategy
 
 - Tracks every curve's price, real SOL reserve, and recent order flow.
-- Enters small paper positions (0.06 SOL) in liquid curves (at least 15 SOL
+- Enters small paper positions (0.04 SOL) in liquid curves (at least 10 SOL
   real reserve) that dipped 0–15% over the last 150 slots while broad-based
   buying returns (at least 62% of recent volume from at least 7 buyers).
 - Exits on +20% take-profit, −10% stop-loss, a trailing stop armed at +10%
